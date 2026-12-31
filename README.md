@@ -2,6 +2,8 @@
 
 ![Model Training for Multimodal Medical Imaging](assets/banner.svg)
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-PEFT%20%7C%20TRL-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![JAX](https://img.shields.io/badge/JAX-Flax%20%7C%20Optax-00A67E?style=flat-square) ![Models](https://img.shields.io/badge/Models-MedGemma%20%7C%20PaliGemma-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
 </div>
 
 ## Overview
@@ -89,3 +91,4 @@ Run `Data_Pre_processing.ipynb` -> `Training.ipynb` -> `Evaluation_old_model.ipy
 
 ## Pretrained & Fine-Tuned Models
 
+Trained checkpoints and model artifacts are hosted on Hugging Face: [sshobhit1106/Project_2025](https://huggingface.co/sshobhit1106/Project_2025/tree/main)
